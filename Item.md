@@ -1,5 +1,5 @@
 Import class:  
-`import mods.projectetw.ItemEMC;`
+`import mods.projectetweaker.ItemEMC;`
 ## Methods
 |Method|Description|
 |--|--|
