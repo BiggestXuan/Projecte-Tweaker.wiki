@@ -51,7 +51,7 @@ Import:
 |--|--|
 |getItemForAlchBag(PlayerEntity player,String color,int slot)|Returns the item in a certain slot of a certain player's alchemy bag of a certain color| 
    
-Only the following colors are available(You can also use lowercase)： 
+Only the following colors are available(You can also use lowercase):  
 BLACK,
 BLUE,
 BROWN,
