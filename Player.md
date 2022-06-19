@@ -71,4 +71,4 @@ YELLOW.
 ### PlayerEntity Expansions
 |Method|Return Type|Description|
 |--|--|--|
-|getItem(String c, int s)||
+|getItem(String c, int s)|ItemStack||
