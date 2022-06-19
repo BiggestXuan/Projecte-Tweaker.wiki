@@ -36,8 +36,8 @@ Import:
 ### PlayerEntity Expansions
 |Method|Return Type|Description|
 |--|--|--|
-|hasKnowledge(PlayerEntity p , ItemStack i)|boolean||
-|hasAllKnowledge(PlayerEntity p)|boolean||
-|addKnowledge(PlayerEntity p ,ItemStack i)|void||
-|removeKnowledge(PlayerEntity p,ItemStack i)|void||
-|knowledge(PlayerEntity p)|void|Export all knowledge of a player to crafttweaker.log|
+|hasKnowledge(ItemStack i)|boolean||
+|hasAllKnowledge()|boolean||
+|addKnowledge(ItemStack i)|void||
+|removeKnowledge(ItemStack i)|void||
+|knowledge()|void|Export all knowledge of a player to crafttweaker.log|
