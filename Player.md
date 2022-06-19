@@ -1,4 +1,5 @@
-Import:
+# EMC  
+Import:  
 `import mods.projectetw.Knowledges;`
 ## Methods
 |Method|Description|
