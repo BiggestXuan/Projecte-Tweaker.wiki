@@ -1,6 +1,6 @@
 # EMC  
 Import:  
-`import mods.projectetw.Knowledges;`
+`import mods.projectetweaker.Knowledges;`
 ## Methods
 |Method|Description|
 |--|--|
@@ -21,7 +21,7 @@ The value cannot be negative, if the incoming value or the return value is negat
   
 # Knowledge
 Import:  
-`import mods.projectetw.Knowledges;`
+`import mods.projectetweaker.Knowledges;`
 ## Methods
 |Method|Description|
 |--|--|
@@ -45,7 +45,7 @@ Import:
 When a player's knowledge is removed, it cannot be synchronized to the client in real time, and the player needs to re-join the world/server to take effect.  
 # AlchBag
 Import:  
-`import mods.projectetw.alchbag;`
+`import mods.projectetweaker.alchbag;`
 ## Methods
 |Method|Description|
 |--|--|
