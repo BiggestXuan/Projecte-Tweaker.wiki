@@ -11,3 +11,17 @@ CTEventManager.register<MCItemTossEvent>(event => {
 	player.addEMC(100);
 });
 ```
+2.Gain knowledge of all picked up items
+```
+import mods.projectetw.Knowledges;
+
+import crafttweaker.api.events.CTEventManager;
+import crafttweaker.api.event.entity.player.MCItemPickupEvent;
+import crafttweaker.api.item.IItemStack;
+
+CTEventManager.register<MCItemPickupEvent>(event => {
+	var item = event.stack;
+	var player = event.player;
+	Knowledges.addKnowledge(player,item);
+});
+```
