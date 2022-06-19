@@ -1,1 +1,0 @@
-This chapter covers EMC operation, knowledge operation, alchemy bag operation.
