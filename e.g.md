@@ -25,3 +25,13 @@ CTEventManager.register<MCItemPickupEvent>(event => {
 	Knowledges.addKnowledge(player,item);
 });
 ```
+### 3.Gives the player the first item in the black alchemy bag after every time he crafts an item
+```
+import crafttweaker.api.events.CTEventManager;
+import crafttweaker.api.event.player.MCItemCraftedEvent;
+
+CTEventManager.register<MCItemCraftedEvent>(event => {
+	var player = event.player;
+	player.give(player.getItem("black",0));
+});
+```
