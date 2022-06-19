@@ -14,7 +14,7 @@ The value cannot be negative, if the incoming value or the return value is negat
 ### PlayerEntity Expansions
 |Method|Return Type|Parameters|Description|
 |--|--|--|--|
-|addEMC|void|long||
-|lossEMC|void|long||
-|getEMC|long|void||
-|setEMC|void|long||
+|addEMC()|void|long||
+|lossEMC()|void|long||
+|getEMC()|long|void||
+|setEMC()|void|long||
