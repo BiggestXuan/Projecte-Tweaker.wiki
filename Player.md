@@ -31,4 +31,13 @@ Import:
 |static void removeKnowledge(PlayerEntity player,ItemStack item)|Remove knowledge to a player|
 |static void clearAllKnowledge(PlayerEntity player)|Clears all knowledge of the player|
 |static void setAllKnowledge(PlayerEntity player)|Let the player acquire all knowledge (Use with caution!)|
-|static void getAllKnowledge(PlayerEntity player)|Export all player knowledge to crafttweaker.log|
+|static void getAllKnowledge(PlayerEntity player)|Export all knowledge of a player to crafttweaker.log|
+  
+### PlayerEntity Expansions
+|Method|Return Type|Description|
+|--|--|--|
+|hasKnowledge(PlayerEntity p , ItemStack i)|boolean||
+|hasAllKnowledge(PlayerEntity p)|boolean||
+|addKnowledge(PlayerEntity p ,ItemStack i)|void||
+|removeKnowledge(PlayerEntity p,ItemStack i)|void||
+|knowledge(PlayerEntity p)|void|Export all knowledge of a player to crafttweaker.log|
