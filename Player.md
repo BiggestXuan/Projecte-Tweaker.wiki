@@ -67,4 +67,8 @@ PINK,
 PURPLE,
 RED,
 WHITE,
-YELLOW.
+YELLOW.  
+### PlayerEntity Expansions
+|Method|Return Type|Description|
+|--|--|--|
+|getItem(String c, int s)||
