@@ -17,4 +17,18 @@ The value cannot be negative, if the incoming value or the return value is negat
 |addEMC(long emc)|void||
 |lossEMC(long emc)|void||
 |getEMC()|long||
-|setEMC(long emc)|void||
+|setEMC(long emc)|void||  
+  
+# Knowledge
+Import:  
+`import mods.projectetw.Knowledges;`
+## Methods
+|Method|Description|
+|--|--|
+|static boolean isKnowledge(PlayerEntity player, ItemStack item)|Determine if a player has a certain knowledge|
+|static boolean checkAllKnowledge(PlayerEntity player)|Determine if a player has all knowledge|
+|static void addKnowledge(PlayerEntity player, ItemStack item)|Add knowledge to a player|
+|static void removeKnowledge(PlayerEntity player,ItemStack item)|Remove knowledge to a player|
+|static void clearAllKnowledge(PlayerEntity player)|Clears all knowledge of the player|
+|static void setAllKnowledge(PlayerEntity player)|Let the player acquire all knowledge (Use with caution!)|
+|static void getAllKnowledge(PlayerEntity player)|Export all player knowledge to crafttweaker.log|
