@@ -13,7 +13,7 @@ CTEventManager.register<MCItemTossEvent>(event => {
 ```
 ### 2.Gain knowledge of all picked up items
 ```
-import mods.projectetw.Knowledges;
+import mods.projectetweaker.Knowledges;
 
 import crafttweaker.api.events.CTEventManager;
 import crafttweaker.api.event.entity.player.MCItemPickupEvent;
