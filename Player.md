@@ -1,5 +1,8 @@
 # EMC  
 Import:  
+0.2.0 and above:  
+`import mods.projectetweaker.EMC;`
+0.1.1 and below:  
 `import mods.projectetweaker.Knowledges;`
 ## Methods
 |Method|Description|
