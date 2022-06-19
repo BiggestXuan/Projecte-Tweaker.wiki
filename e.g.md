@@ -32,6 +32,6 @@ import crafttweaker.api.event.player.MCItemCraftedEvent;
 
 CTEventManager.register<MCItemCraftedEvent>(event => {
 	var player = event.player;
-	player.give(player.getItem("black",0));
+	player.give(player.getItemInAlchBag("black",0));
 });
 ```
