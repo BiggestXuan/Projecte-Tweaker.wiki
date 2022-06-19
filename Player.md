@@ -42,4 +42,28 @@ Import:
 |removeKnowledge(ItemStack i)|void||
 |knowledge()|void|Export all knowledge of a player to crafttweaker.log|  
   
-When a player's knowledge is removed, it cannot be synchronized to the client in real time, and the player needs to re-enter the world/server to take effect.
+When a player's knowledge is removed, it cannot be synchronized to the client in real time, and the player needs to re-join the world/server to take effect.  
+# AlchBag
+Import:  
+`import mods.projectetw.alchbag;`
+## Methods
+|Method|Description|
+|--|--|
+|getItemForAlchBag(PlayerEntity player,String color,int slot)|Returns the item in a certain slot of a certain player's alchemy bag of a certain color|  
+Only the following colors are available(You can also use lowercase)： 
+BLACK,
+BLUE,
+BROWN,
+CYAN,
+GRAY,
+GREEN,
+LIGHT_BLUE,
+LIGHT_GRAY,
+LIME,
+MAGENTA,
+ORANGE,
+PINK,
+PURPLE,
+RED,
+WHITE,
+YELLOW.
