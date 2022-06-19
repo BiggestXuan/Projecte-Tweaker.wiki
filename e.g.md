@@ -11,7 +11,7 @@ CTEventManager.register<MCItemTossEvent>(event => {
 	player.addEMC(100);
 });
 ```
-2.Gain knowledge of all picked up items
+### 2.Gain knowledge of all picked up items
 ```
 import mods.projectetw.Knowledges;
 
