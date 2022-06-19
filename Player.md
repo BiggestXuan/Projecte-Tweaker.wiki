@@ -40,4 +40,6 @@ Import:
 |hasAllKnowledge()|boolean||
 |addKnowledge(ItemStack i)|void||
 |removeKnowledge(ItemStack i)|void||
-|knowledge()|void|Export all knowledge of a player to crafttweaker.log|
+|knowledge()|void|Export all knowledge of a player to crafttweaker.log|  
+  
+When a player's knowledge is removed, it cannot be synchronized to the client in real time, and the player needs to re-enter the world/server to take effect.
