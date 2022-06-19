@@ -48,6 +48,9 @@ Import:
 When a player's knowledge is removed, it cannot be synchronized to the client in real time, and the player needs to re-join the world/server to take effect.  
 # AlchBag
 Import:  
+0.2.0 and above:  
+`import mods.projectetweaker.alchbag;`  
+0.1.1 and below:  
 `import mods.projectetweaker.alchbag;`
 ## Methods
 |Method|Description|
