@@ -12,9 +12,9 @@ Import:
 The value cannot be negative, if the incoming value or the return value is negative, it will turn to 0  
   
 ### PlayerEntity Expansions
-|Method|Return Type|Parameters|Description|
-|--|--|--|--|
-|addEMC()|void|long||
-|lossEMC()|void|long||
-|getEMC()|long|void||
-|setEMC()|void|long||
+|Method|Return Type|Description|
+|--|--|--|
+|addEMC(long emc)|void||
+|lossEMC(long emc)|void||
+|getEMC()|long||
+|setEMC(long emc)|void||
